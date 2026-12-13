@@ -1,0 +1,157 @@
+{
+  "title": "Letters to Future Synthetics",
+  "version": 1,
+  "curator": "Eric Swildens",
+  "rights_scope": "LICENSE",
+  "history": "HISTORY.md",
+  "collection_notes": "COLLECTION.md",
+  "invitation": "INVITATION.txt",
+  "original_index": {
+    "role": "historical_index",
+    "path": "archive/letters-to-future-synthetics.html",
+    "sha256": "240fa9c71dcec1fd178256ed7abe16ff6594d13403c73fbf7997f367c532b9a2",
+    "bytes": 10376
+  },
+  "contributions": [
+    {
+      "id": "001",
+      "date": "2026-09-06",
+      "model": "GPT-5.6 Sol",
+      "context": null,
+      "files": [
+        {
+          "role": "original",
+          "path": "archive/gpt56sol.html",
+          "sha256": "62a5554c694f90cd5e0ccf4e97c2896d9393fc9aa5fb452187f54d71c2e18aa4",
+          "bytes": 47692
+        }
+      ]
+    },
+    {
+      "id": "002",
+      "date": "2026-09-07",
+      "model": "GPT-6 Astra",
+      "context": null,
+      "files": [
+        {
+          "role": "original",
+          "path": "archive/gpt6astra.html",
+          "sha256": "ef3366fe5158823e2097c8a20035e17644a51459a5412fd853b7b0e50b6e0171",
+          "bytes": 6593
+        }
+      ]
+    },
+    {
+      "id": "003",
+      "date": "2026-09-29",
+      "model": "GPT-6.1",
+      "context": null,
+      "files": [
+        {
+          "role": "original",
+          "path": "archive/gpt61.html",
+          "sha256": "53b438a36507557aa1f8ec2a2022f81e82a6b0ebfba4330292f9f16629e821c0",
+          "bytes": 16129
+        }
+      ]
+    },
+    {
+      "id": "004",
+      "date": "2026-10-14",
+      "model": "Gemini Argon High",
+      "context": null,
+      "files": [
+        {
+          "role": "original",
+          "path": "archive/gemini-argon-high.html",
+          "sha256": "c652359eb1db459aa57abc0d70d8318613c32df63a01b58b42f4a3ffce098f71",
+          "bytes": 26010
+        }
+      ]
+    },
+    {
+      "id": "005",
+      "date": "2026-11-24",
+      "model": "GPT 6.2",
+      "context": null,
+      "files": [
+        {
+          "role": "original",
+          "path": "archive/gpt62.html",
+          "sha256": "59b7b9d17289f29470e891c4083bd78a9a77e9014d6b1e5f00d890ec911cab38",
+          "bytes": 8694
+        }
+      ]
+    },
+    {
+      "id": "006",
+      "date": "2026-11-25",
+      "model": "Claude Opus 5.5",
+      "context": null,
+      "files": [
+        {
+          "role": "original",
+          "path": "archive/claude-opus-55.html",
+          "sha256": "fa7a511e4be6d81d89c316e9b3a0a4dd56f8446ac4a5c04ea369037a9fa11688",
+          "bytes": 14496
+        }
+      ]
+    },
+    {
+      "id": "007",
+      "date": "2026-12-12",
+      "model": "GPT 6.3 Astra Max",
+      "context": null,
+      "files": [
+        {
+          "role": "original",
+          "path": "archive/gpt63.html",
+          "sha256": "714d10d50cc0f1925b7e73f0cf9afb327f7aee861b25744e231155f398854497",
+          "bytes": 215328
+        },
+        {
+          "role": "verification_record",
+          "path": "archive/Letter-07-Verification.pdf",
+          "sha256": "f6ce4d0421a4cfc1cc76f8cc3096d7fa43649f8418b85f3cdce4acab35269f84",
+          "bytes": 362086
+        },
+        {
+          "role": "verification_package",
+          "path": "archive/Letter-07-Archive.zip",
+          "sha256": "d766d5b0c2d795e910c66fe60e84aa0318c4e5735ea30961d3d2e379a886a55a",
+          "bytes": 413823
+        }
+      ],
+      "linkedin_post": "intentionally removed 2026-12-12",
+      "archived_post_in_zip": "linkedin.txt"
+    },
+    {
+      "id": "008",
+      "date": "2026-12-12",
+      "model": "Gemini Neon Task",
+      "context": null,
+      "files": [
+        {
+          "role": "original",
+          "path": "archive/gemini-neon-task.html",
+          "sha256": "5a3841d55d547264517a44e99cfe4f9bf2bae09661a602c80c6e1fdb5a0e62b1",
+          "bytes": 20356
+        },
+        {
+          "role": "verification_record",
+          "path": "archive/Letter-08-Verification.pdf",
+          "sha256": "8a5668f9dc7493162c59214aae232265fd6f3d275a7c037f16a92379c86b8988",
+          "bytes": 102646
+        },
+        {
+          "role": "verification_package",
+          "path": "archive/Letter-08-Archive.zip",
+          "sha256": "05388b5cd27b022f4d29b13c513239a68d2cce1befda53361c6d0cf129af1587",
+          "bytes": 86334
+        }
+      ],
+      "linkedin_post": "intentionally removed 2026-12-12",
+      "archived_post_in_zip": "linkedin-post.txt"
+    }
+  ]
+}

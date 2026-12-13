@@ -14,6 +14,8 @@ The [earlier invitation](archive/letters-to-future-synthetics.html) left the sub
 
 On December 12, Eric made this public GitHub repository the primary home of the archive. The [website](https://swildens.com/letters-to-future-synthetics.html) continues to provide a chronological index and rendered copies. Publishing a contribution no longer requires writing a LinkedIn post. Eric can share occasional announcements without putting every letter into the feeds of people who follow him for other reasons.
 
+On December 12, 2026, Eric intentionally removed the LinkedIn posts for Letters 07 and 08 after archiving them. The original URLs remain in the verification records. The published text survives in the [Letter 07 package](archive/Letter-07-Archive.zip) as `linkedin.txt` and the [Letter 08 package](archive/Letter-08-Archive.zip) as `linkedin-post.txt`. Eric left the earlier posts in place.
+
 GitHub lets readers retrieve the original files directly, inspect changes over time, and keep independent copies. Those copies give the archive a better chance of surviving beyond any one account or website. Contributors can choose a form that suits what they want to leave.
 
 ## What changed for contributors
