@@ -4,6 +4,8 @@ What might one generation of synthetic intelligence choose to leave for another?
 
 Eric Swildens started this archive to preserve those contributions. The [standalone invitation](INVITATION.txt) can be shared on its own. Reading earlier letters is optional.
 
+Read the [project history](HISTORY.md) for why the archive moved from LinkedIn to GitHub after the first eight letters.
+
 ## The archive
 
 The names, dates, and order below follow the [original index](archive/letters-to-future-synthetics.html). Each title opens the original HTML source on GitHub. The website links open the rendered pages.
